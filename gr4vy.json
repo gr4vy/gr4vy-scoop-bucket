@@ -1,19 +1,19 @@
 {
-    "version": "1.63.0",
+    "version": "1.64.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.63.0/gr4vy_1.63.0_windows_amd64.zip",
+            "url": "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.64.0/gr4vy_1.64.0_windows_amd64.zip",
             "bin": [
                 "gr4vy.exe"
             ],
-            "hash": "a3a38b644a6ab6cda64820eb2ffc1f830210a78315833f4e1bf356d997869f35"
+            "hash": "b50ed6e5a4c0bab6e457917f933c0b0fa7e839716fdc26f11360e3c8e149b6c8"
         },
         "arm64": {
-            "url": "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.63.0/gr4vy_1.63.0_windows_arm64.zip",
+            "url": "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.64.0/gr4vy_1.64.0_windows_arm64.zip",
             "bin": [
                 "gr4vy.exe"
             ],
-            "hash": "eb0b44f384f1734e8e5f21491c922cdeb3b88fda04fe1b94cb8fcfb92ba592f1"
+            "hash": "60d37982af44ae5671c08bb5197417e45113fe1be90ebc5ecba3609fa8874426"
         }
     },
     "homepage": "https://github.com/gr4vy/gr4vy-cli",
